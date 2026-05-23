@@ -1,0 +1,152 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Instagram Coupon Quiz - Win $500!</title>
+    <link rel="stylesheet" href="/style.css">
+</head>
+<body>
+    <div class="container">
+        <!-- Header -->
+        <header class="header">
+            <div class="header-content">
+                <div class="logo-text">🎉 Instagram Giveaway</div>
+                <div class="timer">🔥 Expires in: <span id="countdown">23:59:59</span></div>
+            </div>
+        </header>
+
+        <!-- Hero Section -->
+        <section class="hero">
+            <div class="hero-content">
+                <div class="badge">OFFICIAL PARTNER</div>
+                <h1>Win a $500 Instagram<br>Coupon Code!</h1>
+                <p>Answer 3 simple questions and get your exclusive coupon instantly. Only 1,247 coupons remaining!</p>
+                <div class="progress-bar">
+                    <div class="progress-fill" style="width: 73%;"></div>
+                    <span>1,247/1,500 claimed</span>
+                </div>
+            </div>
+        </section>
+
+        <!-- Social Proof -->
+        <section class="social-proof">
+            <div class="proof-item">
+                <span class="proof-icon">👤</span>
+                <span>Sarah_J*** won $500</span>
+                <span class="proof-time">2 min ago</span>
+            </div>
+            <div class="proof-item">
+                <span class="proof-icon">👤</span>
+                <span>Mike_Tra*** won $250</span>
+                <span class="proof-time">5 min ago</span>
+            </div>
+            <div class="proof-item">
+                <span class="proof-icon">👤</span>
+                <span>Anna_Bea*** won $500</span>
+                <span class="proof-time">8 min ago</span>
+            </div>
+            <div class="proof-item">
+                <span class="proof-icon">👤</span>
+                <span>Chris_Da*** won $100</span>
+                <span class="proof-time">12 min ago</span>
+            </div>
+        </section>
+
+        <!-- Quiz Section -->
+        <section class="quiz-section" id="quiz">
+            <div class="quiz-container" id="quizContainer">
+                <!-- Question 1 -->
+                <div class="question active" data-question="1">
+                    <div class="question-number">Question 1 of 3</div>
+                    <h2>How often do you use Instagram?</h2>
+                    <div class="options">
+                        <button class="option" onclick="nextQuestion(1, 'daily')">
+                            <span class="option-emoji">📱</span>
+                            <span class="option-text">Multiple times daily</span>
+                        </button>
+                        <button class="option" onclick="nextQuestion(1, 'daily_less')">
+                            <span class="option-emoji">📅</span>
+                            <span class="option-text">Once a day</span>
+                        </button>
+                        <button class="option" onclick="nextQuestion(1, 'weekly')">
+                            <span class="option-emoji">📆</span>
+                            <span class="option-text">A few times a week</span>
+                        </button>
+                        <button class="option" onclick="nextQuestion(1, 'rarely')">
+                            <span class="option-emoji">📭</span>
+                            <span class="option-text">Rarely</span>
+                        </button>
+                    </div>
+                </div>
+
+                <!-- Question 2 -->
+                <div class="question" data-question="2">
+                    <div class="question-number">Question 2 of 3</div>
+                    <h2>What type of content do you post most?</h2>
+                    <div class="options">
+                        <button class="option" onclick="nextQuestion(2, 'photos')">
+                            <span class="option-emoji">🖼️</span>
+                            <span class="option-text">Photos</span>
+                        </button>
+                        <button class="option" onclick="nextQuestion(2, 'stories')">
+                            <span class="option-emoji">📸</span>
+                            <span class="option-text">Stories</span>
+                        </button>
+                        <button class="option" onclick="nextQuestion(2, 'reels')">
+                            <span class="option-emoji">🎬</span>
+                            <span class="option-text">Reels/Videos</span>
+                        </button>
+                        <button class="option" onclick="nextQuestion(2, 'text')">
+                            <span class="option-emoji">💬</span>
+                            <span class="option-text">Text/Links</span>
+                        </button>
+                    </div>
+                </div>
+
+                <!-- Question 3 -->
+                <div class="question" data-question="3">
+                    <div class="question-number">Question 3 of 3</div>
+                    <h2>How would you spend your $500 coupon?</h2>
+                    <div class="options">
+                        <button class="option" onclick="nextQuestion(3, 'shopping')">
+                            <span class="option-emoji">🛍️</span>
+                            <span class="option-text">Shopping</span>
+                        </button>
+                        <button class="option" onclick="nextQuestion(3, 'travel')">
+                            <span class="option-emoji">✈️</span>
+                            <span class="option-text">Travel</span>
+                        </button>
+                        <button class="option" onclick="nextQuestion(3, 'donate')">
+                            <span class="option-emoji">❤️</span>
+                            <span class="option-text">Donate to charity</span>
+                        </button>
+                        <button class="option" onclick="nextQuestion(3, 'save')">
+                            <span class="option-emoji">💰</span>
+                            <span class="option-text">Save it</span>
+                        </button>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Progress indicator -->
+            <div class="quiz-progress">
+                <div class="progress-dot active" data-step="1"></div>
+                <div class="progress-dot" data-step="2"></div>
+                <div class="progress-dot" data-step="3"></div>
+            </div>
+        </section>
+
+        <!-- Loading Overlay (hidden initially) -->
+        <div class="loading-overlay" id="loadingOverlay" style="display:none;">
+            <div class="loading-box">
+                <div class="spinner"></div>
+                <p>Verifying your answers...</p>
+                <p class="loading-sub">Coupon code is being generated</p>
+            </div>
+        </div>
+    </div>
+
+    <script src="/script.js"></script>
+</body>
+</html>
